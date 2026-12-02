@@ -22,4 +22,6 @@ written fresh here in Python with tests. The year is when the pattern
 was built. `paypal-checkout/payment-config.js` holds placeholders where
 the API credentials go.
 
-MIT licensed.
+## Licence
+
+MIT. See [LICENSE](LICENSE).
